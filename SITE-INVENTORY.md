@@ -135,10 +135,10 @@ The men’s breakfast Realm link was not carried forward because that breakfast 
 
 ## Unclear, so left out or flagged
 
-- Sunday student groups: the small-groups page places Refuge (6th–12th) in the 10:15 AM hour. The students page says Sundays at 10:45 AM. The homepage follows 10:15 AM, which is also what the approved preview already said. The students page states both and asks families to confirm with the Welcome Desk or haleythorpe@mid-way.com.
+- Sunday student groups: the old students page said 10:45 AM. The client confirmed 10:15 AM, and that is the time used everywhere now.
 - Hannah Hayes: the staff directory email is hannahstaubs@mid-way.com. The children page also lists hannah@mid-way.com. The staff directory address is the one shown.
 - Ashley Stockdale: the staff directory email is ashleystockdale@mid-way.com. The internship page spells the name Ashely and uses ashelystockdale@mid-way.com. The staff spelling and address are the ones shown.
-- Oasis is “led by Pastor Bob Johnson” on the ministries page. He is not on the staff roster, so he was not added to the staff page.
+- Oasis leadership: mid-way.com still says the ministry is led by Pastor Bob Johnson, and the staff page does not list Rudy. The client said Bob has retired and Rudy Manriguez now leads Oasis. The site does not show another spelling, so the page uses Rudy Manriguez. He is not on the staff page.
 - The beliefs page’s Eternity section repeated the Holy Spirit verse list. Those duplicate references were not copied under Eternity. The eternity paragraph itself was kept.
 - The men’s page cites “As iron sharpens iron” as Psalm 27:17. That sentence is Proverbs 27:17. The new page cites Proverbs.
 - Basketball practices are described as Mondays or Thursdays. The page also says practices begin the week of December 1, 2025, while games begin January 9, 2027. The December 1, 2025 start was left out because those two dates do not fit together.
