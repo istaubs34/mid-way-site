@@ -246,9 +246,7 @@ p { margin: 0 0 1rem; }
   content: "";
   position: absolute;
   inset: 0;
-  background:
-    linear-gradient(180deg, rgba(20, 25, 31, 0.05) 20%, rgba(20, 25, 31, 0.72) 100%),
-    linear-gradient(120deg, rgba(35, 78, 104, 0.35), rgba(20, 25, 31, 0.05) 55%);
+  background: linear-gradient(180deg, rgba(20, 25, 31, 0.28) 0%, rgba(20, 25, 31, 0.55) 42%, rgba(20, 25, 31, 0.88) 100%);
 }
 
 .hero-copy {
@@ -284,7 +282,8 @@ p { margin: 0 0 1rem; }
   margin-bottom: 0.35rem;
 }
 
-.time-label { color: var(--blue); font-size: 0.75rem; letter-spacing: 0.14em; text-transform: uppercase; font-weight: 650; width: 100%; margin: 0 0 0.45rem; }
+.time-label { color: var(--blue); font-size: 0.78rem; letter-spacing: 0.12em; text-transform: uppercase; font-weight: 700; width: 100%; margin: 0 0 0.35rem; }
+.service-count { margin: 0 0 0.7rem; font-weight: 650; color: var(--ink); font-size: 1.05rem; }
 .sunday-times {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -388,25 +387,23 @@ section { padding: clamp(3.2rem, 7vw, 5.5rem) 0; }
 .card .meta { color: var(--gold); font-size: 0.78rem; font-weight: 650; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 0.3rem; }
 
 .media-card {
-  position: relative;
-  min-height: 280px;
-  color: white;
   display: flex;
-  align-items: flex-end;
+  flex-direction: column;
+  color: var(--ink);
+  background: white;
+  border: 1px solid var(--line);
   border-radius: var(--radius);
   overflow: hidden;
   text-decoration: none;
 }
-.media-card img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.media-card img { width: 100%; height: 190px; object-fit: cover; }
 .media-card span {
-  position: relative;
-  z-index: 1;
-  padding: 1.1rem;
-  background: linear-gradient(180deg, transparent, rgba(20, 25, 31, 0.78));
-  width: 100%;
+  padding: 0.95rem 1rem 1.1rem;
+  background: white;
+  color: var(--ink);
 }
-.media-card strong { display: block; font-family: var(--serif); font-size: 1.45rem; letter-spacing: -0.03em; margin: 0.15rem 0; }
-.media-card em { display: block; font-style: normal; color: var(--sand); font-size: 0.85rem; letter-spacing: 0.08em; }
+.media-card strong { display: block; font-family: var(--serif); font-size: 1.35rem; letter-spacing: -0.03em; margin: 0.15rem 0; color: var(--ink); }
+.media-card em { display: block; font-style: normal; color: var(--blue); font-size: 0.78rem; letter-spacing: 0.08em; font-weight: 650; }
 
 .callout {
   background: #fff8ee;
@@ -420,24 +417,26 @@ section { padding: clamp(3.2rem, 7vw, 5.5rem) 0; }
 .mosaic {
   display: grid;
   grid-template-columns: 1.4fr 1fr 1fr;
-  grid-template-rows: 220px 220px;
   gap: 0.6rem;
 }
 .mosaic a {
-  position: relative;
+  display: flex;
+  flex-direction: column;
   overflow: hidden;
   border-radius: 18px;
-  display: block;
+  background: white;
+  border: 1px solid var(--line);
+  text-decoration: none;
+  color: var(--ink);
 }
 .mosaic a:first-child { grid-row: 1 / span 2; }
-.mosaic img { width: 100%; height: 100%; object-fit: cover; }
+.mosaic img { width: 100%; height: 180px; object-fit: cover; }
+.mosaic a:first-child img { height: 100%; min-height: 280px; flex: 1; }
 .mosaic span {
-  position: absolute;
-  left: 0.8rem;
-  bottom: 0.7rem;
-  color: white;
+  padding: 0.55rem 0.75rem 0.7rem;
+  color: var(--ink);
   font-weight: 650;
-  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.45);
+  background: white;
 }
 
 .sermon-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
@@ -454,7 +453,21 @@ section { padding: clamp(3.2rem, 7vw, 5.5rem) 0; }
   font: inherit;
   color: inherit;
 }
+.sermon-shot { position: relative; display: block; }
 .sermon img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.sermon-title {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 0.7rem 0.85rem;
+  background: #14191f;
+  color: #fff;
+  font-family: var(--serif);
+  font-size: 1.15rem;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
 .sermon .body { padding: 0.9rem 1rem 1.1rem; }
 .play {
   display: inline-flex;
@@ -472,22 +485,24 @@ section { padding: clamp(3.2rem, 7vw, 5.5rem) 0; }
   gap: 1rem;
 }
 .refuge-feature {
-  position: relative;
-  min-height: 420px;
+  display: flex;
+  flex-direction: column;
   border-radius: 28px;
   overflow: hidden;
-  color: white;
-  display: flex;
-  align-items: flex-end;
+  color: var(--ink);
+  background: white;
+  border: 1px solid var(--line);
+  text-decoration: none;
 }
-.refuge-feature img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.refuge-feature img { width: 100%; height: 280px; object-fit: cover; }
 .refuge-feature .shade {
-  position: relative;
-  z-index: 1;
-  padding: 1.5rem;
-  background: linear-gradient(180deg, transparent 10%, rgba(20, 25, 31, 0.82));
-  width: 100%;
+  padding: 1.2rem 1.3rem 1.4rem;
+  background: white;
+  color: var(--ink);
 }
+.refuge-feature .shade h2,
+.refuge-feature .shade p { color: var(--ink); }
+.refuge-feature .shade .eyebrow { color: var(--blue); }
 .stack { display: grid; gap: 0.7rem; }
 .stack article {
   background: white;
@@ -742,8 +757,9 @@ th { font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; colo
   }
   .cards-4, .sermon-grid { grid-template-columns: 1fr 1fr; }
   .footer-grid, .week, .page-hero.with-photo, .times { grid-template-columns: 1fr; }
-  .mosaic { grid-template-columns: 1fr 1fr; grid-template-rows: 180px 180px 180px; }
-  .mosaic a:first-child { grid-row: auto; grid-column: 1 / -1; height: 220px; }
+  .mosaic { grid-template-columns: 1fr 1fr; }
+  .mosaic a:first-child { grid-row: auto; grid-column: 1 / -1; }
+  .mosaic a:first-child img { min-height: 200px; height: 200px; }
   .footer-photos { grid-template-columns: repeat(3, 1fr); }
   .staff-grid { grid-template-columns: 1fr 1fr; }
 }
