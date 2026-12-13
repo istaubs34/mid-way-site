@@ -472,6 +472,13 @@ h3 {
   color: var(--muted);
   font-size: 0.92rem;
 }
+.times-band .season-note {
+  color: var(--accent);
+  font-size: 0.72rem;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+  line-height: 1.2;
+}
 .times-band a:hover strong { color: var(--accent); }
 
 /* Schedule */
