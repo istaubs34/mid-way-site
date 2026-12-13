@@ -284,9 +284,40 @@ p { margin: 0 0 1rem; }
   margin-bottom: 0.35rem;
 }
 
-.time-row { display: flex; flex-wrap: wrap; gap: 0.45rem 0.8rem; align-items: baseline; }
-.time-row strong { font-family: var(--serif); font-size: clamp(1.45rem, 2.4vw, 2rem); font-weight: 600; letter-spacing: -0.03em; }
-.time-label { color: var(--muted); font-size: 0.82rem; letter-spacing: 0.12em; text-transform: uppercase; font-weight: 600; width: 100%; }
+.time-label { color: var(--blue); font-size: 0.75rem; letter-spacing: 0.14em; text-transform: uppercase; font-weight: 650; width: 100%; margin: 0 0 0.45rem; }
+.sunday-times {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem 1.25rem;
+}
+.worship-time,
+.group-time {
+  font-family: var(--serif);
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+  margin: 0;
+}
+.worship-time {
+  font-weight: 600;
+  color: var(--ink);
+  font-size: clamp(1.9rem, 3.5vw, 3.3rem);
+  white-space: nowrap;
+}
+.group-time {
+  margin-top: 0.35rem;
+  font-weight: 500;
+  color: var(--muted);
+  font-size: clamp(0.95rem, 1.75vw, 1.65rem);
+}
+.group-time span {
+  display: block;
+  font-family: var(--sans);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: 0.15rem;
+}
 .times address {
   font-style: normal;
   font-weight: 600;
@@ -715,6 +746,12 @@ th { font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; colo
   .mosaic a:first-child { grid-row: auto; grid-column: 1 / -1; height: 220px; }
   .footer-photos { grid-template-columns: repeat(3, 1fr); }
   .staff-grid { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 640px) {
+  .sunday-times { grid-template-columns: 1fr; gap: 0.95rem; }
+  .worship-time { font-size: 2.15rem; }
+  .group-time { font-size: 1.08rem; }
 }
 
 @media (max-width: 760px) {

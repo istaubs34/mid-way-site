@@ -14,7 +14,7 @@ The new site is 15 pages. The only form is Contact us (`contact.html`, repeated 
 6. Events — `events.html`
 7. Ministries — `ministries/index.html`
 8. Kids — `ministries/kids.html`
-9. Students — `ministries/students.html` (also links to https://refugestudents.pages.dev)
+9. Students (Refuge) — `refuge/index.html` (the Refuge site, copied in and linked from the Students nav)
 10. Young adults — `ministries/young-adults.html` (links to https://www.theexchangembc.com/)
 11. Adults and groups — `ministries/adults.html`
 12. Men — `ministries/men.html`
@@ -48,7 +48,7 @@ The new site is 15 pages. The only form is Contact us (`contact.html`, repeated 
 | https://www.mid-way.com/basketball | Merged into Kids. Games January 9–February 13, 2027, plus the Realm registration link. |
 | https://www.mid-way.com/cheer | Merged into Kids. Games January 9–February 13, 2027, cost $125, plus the Realm registration link. |
 | https://www.mid-way.com/servekids | Merged into Kids. The interest form was not rebuilt. Email and Contact us instead. |
-| https://www.mid-way.com/students | Kept as `ministries/students.html`, with a link to https://refugestudents.pages.dev. The old menu sent Youth to https://www.refugembc.com. |
+| https://www.mid-way.com/students | Replaced by the Refuge site at `/refuge/` (from istaubs34/refuge-site, commit df8368f). The old menu sent Youth to https://www.refugembc.com. The short Students summary page was removed so the nav opens Refuge directly. |
 | https://www.mid-way.com/women | Kept as `ministries/women.html` (Flourish). |
 | https://www.mid-way.com/prayerteam | Merged into Women. The signup form was not rebuilt. Email Ashley or Contact us. |
 | https://www.mid-way.com/mentoring | Merged into Women. |
@@ -121,7 +121,7 @@ The jobs page linked the words “willing to become one” to https://www.waterm
 - Instagram: https://www.instagram.com/midwaybaptist/
 - Church calendar: https://mid-way.churchcenter.com/calendar?view=month
 - The Exchange: https://www.theexchangembc.com/
-- Refuge site used here: https://refugestudents.pages.dev
+- Refuge site used here: `/refuge/` (copied from the Refuge repo; church-site links point at this homepage)
 - Small-group PDF: https://www.mid-way.com/_files/ugd/0d6499_ce05474530594cf28ae3c532b71825f4.pdf
 - Student small-group PDF: https://www.mid-way.com/_files/ugd/0d6499_028c60a505de4b488445a84c277c2b0f.pdf
 - Refuge Fall 2026 PDF: https://www.refugembc.com/_files/ugd/228060_27035651e4b3496c942d2cef365490e7.pdf
