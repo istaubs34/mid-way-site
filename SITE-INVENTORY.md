@@ -148,7 +148,7 @@ The men’s breakfast Realm link was not carried forward because that breakfast 
 - Graduate Sunday, June 7, 2026, is still under “upcoming” on the students page. That date has passed, so it is not listed as upcoming.
 - The residency “Apply now” button points at a Google Form `/edit` URL. It is linked as published. It may be an owner link rather than a public form.
 - No current missions page beyond the 2021 conference was published, so there is no missions page here.
-- Young Pros is a Sunday 10:15 class (Isaac Staubs and Keith Parker, ages 23–28), not its own ministry site. It is mentioned under small groups and young adults.
+- Young Pros is its own Sunday class (ages 23–28, 10:15 AM, Room A111, Isaac Staubs and Keith Parker), not part of The Exchange. The Exchange Sunday group is Launch, ages 18–23, Room A210, also at 10:15 AM.
 
 ## Blog posts
 
