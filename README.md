@@ -15,9 +15,10 @@ Fonts are Fraunces and Outfit. Surfaces are linen and cream. Slate blue is `#234
 | Sermons | `sermons.html` |
 | Events | `events.html` |
 | Ministries | `ministries/index.html` |
-| Kids | `ministries/kids.html` |
+| Kids | `kids/index.html` |
 | Students (Refuge) | `refuge/index.html` |
-| Young adults (The Exchange) | `ministries/young-adults.html` |
+| Young adults (The Exchange) | `exchange/index.html` |
+| Sports (SOAR) | `sports/index.html` |
 | Adults and groups | `ministries/adults.html` |
 | Men | `ministries/men.html` |
 | Women | `ministries/women.html` |
@@ -30,7 +31,7 @@ Fonts are Fraunces and Outfit. Surfaces are linen and cream. Slate blue is `#234
 
 - Giving, event registration, and the app open the same Realm and Subsplash URLs the current site uses.
 - Refuge students live on this site at `/refuge/`, with their own design. The Refuge contact form still posts to FormSubmit.
-- The Exchange continues at https://www.theexchangembc.com/
+- The Exchange lives on this site at `/exchange/`, built from https://www.theexchangembc.com. That external site is not the link destination.
 - The Flourish blog stays at https://www.mid-way.com/blog
 
 ## Forms

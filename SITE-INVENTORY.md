@@ -13,14 +13,15 @@ The new site is 15 pages. The only form is Contact us (`contact.html`, repeated 
 5. Sermons — `sermons.html`
 6. Events — `events.html`
 7. Ministries — `ministries/index.html`
-8. Kids — `ministries/kids.html`
-9. Students (Refuge) — `refuge/index.html` (the Refuge site, copied in and linked from the Students nav)
-10. Young adults — `ministries/young-adults.html` (links to https://www.theexchangembc.com/)
-11. Adults and groups — `ministries/adults.html`
-12. Men — `ministries/men.html`
-13. Women — `ministries/women.html`
-14. Give — `give.html` (opens Realm)
-15. Contact — `contact.html`
+8. Kids — `kids/index.html`
+9. Students (Refuge) — `refuge/index.html`
+10. Young adults (The Exchange) — `exchange/index.html`
+11. Sports (SOAR) — `sports/index.html`
+12. Adults and groups — `ministries/adults.html`
+13. Men — `ministries/men.html`
+14. Women — `ministries/women.html`
+15. Give — `give.html` (opens Realm)
+16. Contact — `contact.html`
 
 ## Main pages
 
@@ -40,7 +41,7 @@ The new site is 15 pages. The only form is Contact us (`contact.html`, repeated 
 | https://www.mid-way.com/event-list | Dropped. Stale list (summer camp, VBS, sample event, fall soccer) that disagrees with the current events page. |
 | https://www.mid-way.com/give | Kept as `give.html`. Give button is the same Realm URL. |
 | https://www.mid-way.com/our-ministries | Kept as the ministries hub. |
-| https://www.mid-way.com/children | Kept as `ministries/kids.html`. |
+| https://www.mid-way.com/children | Rebuilt as `/kids/`. |
 | https://www.mid-way.com/awana | Merged into Kids. Realm registration link kept. |
 | https://www.mid-way.com/sports | Merged into Kids (SOAR). |
 | https://www.mid-way.com/t-ball | Merged into Kids. Spring 2026 dates have passed, so they are not shown as upcoming. |
@@ -120,7 +121,7 @@ The jobs page linked the words “willing to become one” to https://www.waterm
 - Facebook: https://www.facebook.com/mbcfamily
 - Instagram: https://www.instagram.com/midwaybaptist/
 - Church calendar: https://mid-way.churchcenter.com/calendar?view=month
-- The Exchange: https://www.theexchangembc.com/
+- The Exchange content source: https://www.theexchangembc.com (home, about, aboutus, services, events, watch). The site links to `/exchange/`, not out to that domain.
 - Refuge site used here: `/refuge/` (copied from the Refuge repo; church-site links point at this homepage)
 - Small-group PDF: https://www.mid-way.com/_files/ugd/0d6499_ce05474530594cf28ae3c532b71825f4.pdf
 - Student small-group PDF: https://www.mid-way.com/_files/ugd/0d6499_028c60a505de4b488445a84c277c2b0f.pdf
