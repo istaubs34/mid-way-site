@@ -776,7 +776,7 @@ h3 {
   width: 100%;
   aspect-ratio: 4 / 5;
   object-fit: cover;
-  object-position: center 18%;
+  object-position: center center;
   border-radius: 12px;
   margin-bottom: 12px;
 }
@@ -795,6 +795,15 @@ h3 {
   overflow-wrap: anywhere;
 }
 .team-grid a:hover { text-decoration: underline; }
+
+@media (max-width: 639px) {
+  .team-grid {
+    grid-template-columns: 1fr;
+    gap: 2.75rem;
+    justify-items: center;
+  }
+  .team-grid li { width: 92%; }
+}
 
 /* Visit */
 
