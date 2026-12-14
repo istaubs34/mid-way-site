@@ -276,6 +276,10 @@ h3 {
 }
 
 .logo {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.45rem;
+  white-space: nowrap;
   font-family: var(--wide);
   font-stretch: 125%;
   font-weight: 700;
@@ -285,7 +289,16 @@ h3 {
   color: var(--ink);
   line-height: 1;
 }
+.logo-yth {
+  font-family: var(--display);
+  font-stretch: 100%;
+  font-weight: 500;
+  font-size: 0.72rem;
+  letter-spacing: -0.02em;
+  color: var(--muted);
+}
 .logo:hover { color: var(--accent); }
+.logo:hover .logo-yth { color: var(--accent); }
 
 .nav-toggle {
   position: relative;
