@@ -1,0 +1,105 @@
+/* Shared "Bringing kids or students?" card. Colors are set on the card
+   so it matches the main site even on pages with their own palette. */
+.family-card {
+  --fc-ink: #16181b;
+  --fc-blue: #155f86;
+  --fc-deep: #0f4a68;
+  --fc-sand: #f3e2c4;
+  --fc-paper: #fffcf8;
+  --fc-cream: #f4f0e8;
+  --fc-muted: #3d464c;
+  margin: 1.15rem 0 0;
+  padding: 1.15rem 1.15rem 1.2rem;
+  background: linear-gradient(180deg, #fff 0%, var(--fc-cream) 100%);
+  border: 1px solid rgba(22, 24, 27, 0.12);
+  border-radius: 24px;
+  box-shadow: 0 16px 40px rgba(20, 25, 31, 0.08);
+  color: var(--fc-ink);
+}
+.times > .family-card { grid-column: 1 / -1; }
+.family-card h3 {
+  margin: 0 0 0.9rem;
+  font-family: "Helvetica Now Display", "Helvetica Neue", Helvetica, "Outfit", sans-serif;
+  font-weight: 650;
+  font-size: clamp(1.35rem, 2.2vw, 1.75rem);
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+  color: var(--fc-ink);
+}
+.family-tiers {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.7rem;
+}
+.family-tier {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 0.9rem;
+  align-items: center;
+  background: #fff;
+  border: 1px solid rgba(22, 24, 27, 0.12);
+  border-radius: 18px;
+  padding: 0.9rem 1rem;
+}
+.family-tier-mark {
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  background: var(--fc-sand);
+  color: var(--fc-deep);
+}
+.family-tier-name {
+  margin: 0;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--fc-muted);
+}
+.family-tier-label {
+  margin: 0.12rem 0 0;
+  font-size: clamp(1.15rem, 2vw, 1.45rem);
+  font-weight: 750;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  color: var(--fc-blue);
+}
+.family-tier > div > p:last-child {
+  margin: 0.35rem 0 0;
+  line-height: 1.45;
+  color: var(--fc-ink);
+}
+.family-tier-kid .family-tier-mark { background: #e7f1f6; color: var(--fc-blue); }
+.family-tier-refuge {
+  align-items: start;
+  background: var(--fc-deep);
+  border-color: var(--fc-deep);
+  color: var(--fc-paper);
+}
+.family-tier-refuge .family-tier-mark {
+  background: var(--fc-sand);
+  color: var(--fc-deep);
+}
+.family-tier-badge {
+  display: inline-block;
+  margin: 0 0 0.4rem;
+  padding: 0.32rem 0.75rem;
+  border-radius: 999px;
+  background: var(--fc-sand);
+  color: var(--fc-deep);
+  font-weight: 800;
+  font-size: clamp(1.15rem, 2.4vw, 1.5rem);
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+}
+.family-tier-refuge .family-tier-name { color: var(--fc-sand); }
+.family-tier-refuge > div > p:last-child { color: var(--fc-paper); }
+@media (max-width: 640px) {
+  .family-card { padding: 1rem 0.8rem 0.9rem; border-radius: 20px; }
+  .family-tier { padding: 0.8rem 0.75rem; gap: 0.7rem; }
+  .family-tier-mark { width: 2.45rem; height: 2.45rem; }
+}
