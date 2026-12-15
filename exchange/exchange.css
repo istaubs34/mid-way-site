@@ -1,12 +1,12 @@
 :root {
-  --cream: #faf8f5;
-  --paper: #f2efea;
-  --sand: #f3e2c4;
-  --gold: #c8924a;
-  --ink: #14191f;
-  --blue: #234e68;
-  --muted: #5c564e;
-  --line: #e4ddd4;
+  --cream: #f3f1ec;
+  --paper: #fffcf8;
+  --sand: #e7f2f6;
+  --gold: #155f86;
+  --ink: #16181b;
+  --blue: #155f86;
+  --muted: #3d464c;
+  --line: rgba(22, 24, 27, 0.16);
   --display: "Helvetica Now Display", "Helvetica Neue", Helvetica, "Inter Tight", Arial, sans-serif;
   --serif: "Fraunces", Palatino, serif;
   --sans: "Outfit", "Segoe UI", sans-serif;
