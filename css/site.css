@@ -682,9 +682,8 @@ a.card:hover { border-color: var(--gold); }
     transform-origin: 42% 42%;
   }
   .sermon-grid .sermon:nth-child(1) .sermon-photo img {
-    object-position: 34% 38%;
-    transform: scale(1.22);
-    transform-origin: 36% 40%;
+    object-position: 58% 38%;
+    transform: none;
   }
   .sermon-grid .sermon:nth-child(3) .sermon-photo img {
     object-position: 24% 36%;
