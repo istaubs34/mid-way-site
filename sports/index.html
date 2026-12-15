@@ -17,6 +17,7 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,650&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="sports.css">
+  <link rel="stylesheet" href="/css/events.css">
 </head>
 <body>
   <header>
@@ -79,6 +80,12 @@
         </article>
       </div>
     </section>
+    <section>
+      <div class="wrap">
+        <h2>Upcoming Events</h2>
+        <div data-events="sports" data-contact="mailto:kevin.hinton@mid-way.com"></div>
+      </div>
+    </section>
   </main>
   <footer>
     <div class="wrap">
@@ -86,6 +93,7 @@
       <p>6910 Fayetteville Rd., Raleigh, NC 27603 · <a href="mailto:kevin.hinton@mid-way.com">kevin.hinton@mid-way.com</a></p>
     </div>
   </footer>
+  <script src="/js/events.js"></script>
   <script>
     var b = document.querySelector(".menu"), n = document.getElementById("nav");
     b.addEventListener("click", function () { var o = n.classList.toggle("open"); b.setAttribute("aria-expanded", o ? "true" : "false"); });

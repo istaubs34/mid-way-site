@@ -17,6 +17,7 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,560;1,9..144,560&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="kids.css">
+  <link rel="stylesheet" href="/css/events.css">
 </head>
 <body>
   <header>
@@ -96,10 +97,18 @@
       <img src="../photos/kids-volunteers-hug-landscape.jpg" alt="A volunteer hugging a child" class="shot">
     </div>
   </section>
+  <section>
+    <div class="wrap">
+      <h2>Upcoming Events</h2>
+      <div data-events="kids" data-contact="/contact.html"></div>
+    </div>
+  </section>
   <section id="awana">
     <div class="wrap grid2">
       <div>
         <h2><span class="star">★</span> Awana</h2>
+        <h3>Upcoming Events</h3>
+        <div data-events="awana" data-contact="/contact.html"></div>
         <p>Sunday evenings at 6:00 PM during the semester. The club year on the Awana page began September 13. Clubbers learn that God is real, that He loves them, and that He has expressed that love through Jesus.</p>
         <ul>
           <li>Puggles — 2 years</li>
@@ -130,6 +139,7 @@
   <footer class="wrap">
     <p>Mid-Way Kids · <a href="/">Mid-Way Baptist Church</a> · 6910 Fayetteville Rd., Raleigh</p>
   </footer>
+  <script src="/js/events.js"></script>
   <script>
     var b = document.querySelector(".menu"), n = document.getElementById("nav");
     b.addEventListener("click", function () { var o = n.classList.toggle("open"); b.setAttribute("aria-expanded", o ? "true" : "false"); });

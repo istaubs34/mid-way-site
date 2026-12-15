@@ -1,0 +1,48 @@
+.event-filters { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0 0 1.2rem; }
+.event-filters button {
+  border: 1px solid #234e68;
+  background: #fff;
+  color: #234e68;
+  border-radius: 999px;
+  min-height: 40px;
+  padding: 0.3rem 0.85rem;
+  font: 600 0.9rem Outfit, "Segoe UI", sans-serif;
+}
+.event-filters button[aria-pressed="true"] { background: #234e68; color: #fff; }
+.event-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.8rem; }
+.event-cards-big { grid-template-columns: repeat(2, 1fr); margin-bottom: 2rem; }
+.event-card-big { padding: 1.2rem 1.15rem 1.2rem; }
+.event-card-big h3 { font-size: clamp(1.45rem, 2vw, 1.9rem); }
+.event-ministry {
+  display: inline-block;
+  margin: 0 0.4rem 0.35rem 0;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #234e68;
+}
+.event-card {
+  background: #fff;
+  border: 1px solid #e4ddd4;
+  border-radius: 18px;
+  padding: 0.95rem 1rem 1.05rem;
+}
+.event-card h3 { font-size: 1.25rem; margin: 0.2rem 0 0.35rem; }
+.event-card p { margin: 0 0 0.45rem; }
+.event-card .date-pill {
+  display: inline-block;
+  margin: 0 0 0.35rem;
+  padding: 0.15rem 0.55rem;
+  border-radius: 999px;
+  background: #f3e2c4;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+.events-empty { margin: 0; }
+.recap { max-width: 760px; }
+.recap .sermon { width: 100%; }
+.recap-frame { width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: 24px; background: #14191f; }
+@media (max-width: 800px) {
+  .event-cards { grid-template-columns: 1fr; }
+}

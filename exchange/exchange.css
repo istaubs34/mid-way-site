@@ -7,6 +7,7 @@
   --blue: #234e68;
   --muted: #5c564e;
   --line: #e4ddd4;
+  --display: "Helvetica Now Display", "Helvetica Neue", Helvetica, "Inter Tight", Arial, sans-serif;
   --serif: "Fraunces", Palatino, serif;
   --sans: "Outfit", "Segoe UI", sans-serif;
 }
@@ -18,14 +19,14 @@ a { color: var(--blue); }
 .skip { position: absolute; left: 1rem; top: -4rem; background: var(--blue); color: #fff; padding: 0.5rem 0.8rem; border-radius: 999px; }
 .skip:focus { top: 0.6rem; }
 .wrap { width: min(1120px, calc(100% - 2rem)); margin: 0 auto; }
-h1, h2, h3 { font-family: var(--serif); letter-spacing: -0.03em; line-height: 1.02; margin: 0 0 0.5rem; }
+h1, h2, h3 { font-family: var(--display); font-weight: 600; letter-spacing: -0.04em; line-height: 1.02; margin: 0 0 0.5rem; }
 h1 { font-size: clamp(3.4rem, 9vw, 7rem); }
 h2 { font-size: clamp(2.1rem, 4vw, 3.4rem); }
 .eyebrow { margin: 0 0 0.5rem; font-size: 0.75rem; font-weight: 650; letter-spacing: 0.16em; text-transform: uppercase; color: var(--blue); }
 header { position: sticky; top: 0; z-index: 5; background: rgba(250,248,245,.94); backdrop-filter: blur(12px); border-bottom: 1px solid transparent; }
 header.is-stuck { border-bottom-color: var(--line); }
 .bar { width: min(1120px, calc(100% - 1.5rem)); margin: 0 auto; min-height: 72px; display: flex; align-items: center; gap: 1rem; }
-.word { font-family: var(--serif); font-size: 1.7rem; color: var(--ink); text-decoration: none; letter-spacing: -0.03em; }
+.word { font-family: var(--display); font-weight: 600; font-size: 1.7rem; color: var(--ink); text-decoration: none; letter-spacing: -0.04em; }
 nav { margin-left: auto; display: flex; align-items: center; gap: 0.85rem; }
 nav a { color: var(--blue); text-decoration: none; font-weight: 600; }
 .btn { display: inline-flex; align-items: center; min-height: 46px; padding: 0.6rem 1.1rem; border-radius: 999px; text-decoration: none; font-weight: 650; border: 1.5px solid transparent; }
@@ -45,7 +46,7 @@ section { padding: clamp(3rem, 7vw, 5.2rem) 0; }
 .band { background: var(--paper); }
 .split, .when { display: grid; grid-template-columns: 1.1fr .9fr; gap: 1.2rem; align-items: center; }
 .when { align-items: end; }
-.clock { font-family: var(--serif); font-size: clamp(3.2rem, 8vw, 6.2rem); line-height: .92; letter-spacing: -0.04em; margin: 0; }
+.clock { font-family: var(--display); font-weight: 600; font-size: clamp(3.2rem, 8vw, 6.2rem); line-height: .92; letter-spacing: -0.045em; margin: 0; }
 .subtime { color: var(--muted); font-size: 1.15rem; margin-top: .4rem; }
 .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
 .card { background: #fff; border: 1px solid var(--line); border-radius: 22px; overflow: hidden; }

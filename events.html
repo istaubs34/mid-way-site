@@ -20,6 +20,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,560;0,9..144,600;0,9..144,700;1,9..144,560&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/css/site.css">
+  <link rel="stylesheet" href="/css/events.css">
   
 </head>
 <body>
@@ -33,7 +34,7 @@
           <a href="/plan-a-visit.html">Visit</a><a href="/about.html">About</a><a href="/sermons.html">Sermons</a><a href="/events.html" aria-current="page">Events</a>
           <div class="nav-drop">
             <button type="button" aria-expanded="false" aria-haspopup="true">Ministries</button>
-            <div class="nav-panel"><a href="/ministries/">All ministries</a><a href="/kids/">Kids</a><a href="/refuge/">Students</a><a href="/exchange/">Young Adults</a><a href="/sports/">Sports</a><a href="/ministries/adults.html">Adults & Groups</a><a href="/ministries/men.html">Men</a><a href="/ministries/women.html">Women</a></div>
+            <div class="nav-panel"><a href="/ministries/">All ministries</a><a href="/kids/">Kids</a><a href="/refuge/">Students</a><a href="/exchange/">Young Adults</a><a href="/sports/">Sports</a><a href="/ministries/adults.html">Adults & Groups</a><a href="/ministries/men.html">Forge</a><a href="/ministries/women.html">Women</a></div>
           </div>
           <a href="/give.html">Give</a>
           <a href="/contact.html">Contact</a>
@@ -51,15 +52,21 @@
       <p><a href="https://mid-way.churchcenter.com/calendar?view=month" target="_blank" rel="noopener">Open the church calendar</a></p>
     </div>
     <section>
-      <div class="wrap">
-        <article class="event"><img src="/photos/small-group-seniors-room-landscape.jpg" alt="Older adults gathered in a classroom" loading="lazy"><div class="body"><p class="date-pill">Tuesday, December 15 · 11:00 AM</p><h3>Oasis Christmas Luncheon</h3><p>One Starry Night: a catered meal, a short devotion, worship through song, and fellowship. Cost is $20 per person. <a href="https://onrealm.org/MidWay/PublicRegistrations/Event?linkString=YjI5MzJlZjItZDM2ZC00OTAxLWFmYzktYjRmZDAxNGM2NDcw" target="_blank" rel="noopener">Register on Realm</a></p></div></article>
-        <article class="event"><img src="/photos/worship-hands-raised-bw-large-landscape.jpg" alt="Congregation with hands raised" loading="lazy"><div class="body"><p class="date-pill">Thursday, December 24 · 4:00 and 5:30 PM</p><h3>Christmas Eve candlelight</h3><p>Celebrate the birth of our Savior. Pastor Craig Dyson reads the Christmas story. Childcare is available for birth through age 5.</p></div></article>
-        <article class="event"><img src="/photos/welcome-desk-two-volunteers-landscape.jpg" alt="Welcome desk volunteers" loading="lazy"><div class="body"><p class="date-pill">Sunday, January 10 · 11:30 AM</p><h3>Next Steps 101</h3><p>Membership and maturity. For anyone interested in small groups, church membership, baptism, and more. The class covers your purpose and a personal quiet time. Childcare is provided. <a href="https://onrealm.org/MidWay/PublicRegistrations/Event?linkString=MmFmMDI2MjgtYWMxOS00NjFkLTg4YjEtYjUwNjAxMzc1NGFm" target="_blank" rel="noopener">Register on Realm</a></p></div></article>
-        <article class="event"><img src="/photos/small-group-adults-coffee-landscape.jpg" alt="Adults in conversation" loading="lazy"><div class="body"><p class="date-pill">Sunday, January 24 · 11:30 AM</p><h3>Next Steps 201</h3><p>Growth and serving, for those who have completed Next Steps 101. Childcare is provided.</p></div></article>
-        <article class="event"><img src="/photos/serve-two-volunteers-outdoor-landscape.jpg" alt="Two volunteers at an outdoor gathering" loading="lazy"><div class="body"><p class="date-pill">Sunday, February 7 · 11:30 AM</p><h3>Next Steps 301</h3><p>Purpose and mission, for those who have completed Next Steps 101 and 201. Childcare is provided.</p></div></article>
-        <article class="event"><img src="/photos/worship-open-bible-in-pew-landscape.jpg" alt="An open Bible" loading="lazy"><div class="body"><p class="date-pill">Sunday, January 17, 2027 · 6:00 PM</p><h3>Life University (Life U)</h3><p>Seasonal, not every week. Next semester begins Sunday, January 17, 2027. Classes meet 6:00–7:30 PM for 6 to 8 weeks.</p></div></article>
-        <article class="event"><img src="/photos/young-adults-outdoor-group-landscape.jpg" alt="A group of young adults outdoors" loading="lazy"><div class="body"><p class="date-pill">February 5–7</p><h3>Passion Conference</h3><p>The group leaves early on the 5th, travels together, and attends with group seating and a hotel. The total cost is $275, covering the conference ticket, travel, and hotel. A $50 deposit reserves a spot. Ninety spots are available. For more information email <a href="mailto:caseyhartley@mid-way.com">caseyhartley@mid-way.com</a>.</p></div></article>
-        <article class="event"><img src="/photos/refuge-guys-blindfold-game-landscape.jpg" alt="Refuge students playing a game" loading="lazy"><div class="body"><p class="date-pill">February 12–13</p><h3>Refuge Connect</h3><p>For students in 6th–12th grade. Two days in host homes, worship from the Exchange worship team, outreach, and messages from guest speaker Jacob King. The published theme for RCW 2027 is Love. Student cost is $50. <a href="https://onrealm.org/MidWay/PublicRegistrations/Event?linkString=YmJiNjI3ZTUtMzk2Ny00Y2VjLTlhMTMtYjUxNDAxMzQ2YmVi" target="_blank" rel="noopener">Register on Realm</a></p></div></article>
+      <div class="wrap" id="events-hub">
+        <div class="event-filters" role="group" aria-label="Filter by ministry">
+          <button type="button" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" data-filter="adults" aria-pressed="false">Adults</button>
+          <button type="button" data-filter="kids" aria-pressed="false">Kids</button>
+          <button type="button" data-filter="refuge" aria-pressed="false">Refuge</button>
+          <button type="button" data-filter="exchange" aria-pressed="false">Exchange</button>
+          <button type="button" data-filter="sports" aria-pressed="false">Sports</button>
+          <button type="button" data-filter="women" aria-pressed="false">Women</button>
+          <button type="button" data-filter="forge" aria-pressed="false">Forge</button>
+        </div>
+        <h2>Big events</h2>
+        <div id="big-events" class="event-cards event-cards-big"></div>
+        <h2>Upcoming Events</h2>
+        <div id="regular-events" class="event-cards"></div>
       </div>
     </section>
     
@@ -121,5 +128,6 @@
     </footer>
     
   <script src="/js/site.js"></script>
+  <script src="/js/events.js"></script>
 </body>
 </html>
