@@ -45,13 +45,36 @@
       <img src="../photos/sports-soar-basketball-landscape.jpg" alt="Kids playing basketball in the gym">
     </div>
     <section>
+      <div class="wrap">
+        <h2>Seasons</h2>
+        <div class="seasons">
+          <article>
+            <p class="tag">Jan–Feb</p>
+            <h3>Basketball and cheer</h3>
+            <p>Games January 9–February 13, 2027. Ages 4–12. Basketball $95. Cheer $125.</p>
+            <p>Registration was September 27–November 1, 2026.</p>
+          </article>
+          <article>
+            <p class="tag">Mar–May</p>
+            <h3>T-ball</h3>
+            <p>Ages 3–6. Games were March 28–May 9, 2026, at the Mid-Way ballfield. Fee $95. A new season is not posted.</p>
+          </article>
+          <article>
+            <p class="tag">Jul–Oct</p>
+            <h3>Soccer</h3>
+            <p>Ages 4–12. Registration was July 5–August 16, 2026. Games were September 12–October 17. Fee $95. A later season is not posted.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section>
       <div class="wrap leagues">
         <article class="league" id="basketball">
           <div class="tag">Hoops</div>
           <div style="padding:1rem 1.1rem 1.15rem">
             <h2>Basketball · ages 4–12</h2>
             <p>Winter league in three groups: 4–6, 7–9, and 10–12. Groups can change with registration, and a player may “play up” at the director’s discretion. Recreational and semi-competitive.</p>
-            <p>Practice once a week, Mondays or Thursdays, 6:00–7:00 or 7:00–8:00. Games run January 9 through February 13, 2027, Saturdays between 9:00 AM and 4:00 PM, about an hour. Schedules are emailed. Registration on the sports page opened September 27, 2026.</p>
+            <p>Practice once a week, Mondays or Thursdays, 6:00–7:00 or 7:00–8:00. Games run January 9 through February 13, 2027, Saturdays between 9:00 AM and 4:00 PM, about an hour. Schedules are emailed. The fee is $95. Registration was September 27 through November 1, 2026.</p>
             <p>Each team needs a head coach and an assistant. <a href="mailto:kevin.hinton@mid-way.com">Ask Kevin about coaching.</a></p>
             <p><a class="btn" href="https://onrealm.org/MidWay/PublicRegistrations/Event?linkString=NWQ2MzE1NmItMzg1ZS00NzZiLTgyZjItYjRiODAxMWU5ZWRl">Basketball registration on Realm</a></p>
           </div>
@@ -76,9 +99,42 @@
           <div class="tag">T-ball</div>
           <div style="padding:1rem 1.1rem 1.15rem">
             <h2>T-ball · ages 3–6</h2>
-            <p>A developmental Saturday league at the Mid-Way ballfield. One hour, with the first 30 minutes for practice, between 9:00 AM and 12:00 PM. Players need a glove, cleats, and baseball pants. A jersey is provided. Siblings can be placed together when roster space allows. The published spring 2026 games, March 28 through May 9, have passed. A new season is not posted.</p>
+            <p>A developmental Saturday league at the Mid-Way ballfield. One hour, with the first 30 minutes for practice, between 9:00 AM and 12:00 PM. Players need a glove, cleats, and baseball pants. A jersey is provided. The fee is $95. Siblings can be placed together when roster space allows. The published spring 2026 games, March 28 through May 9, have passed. A new season is not posted.</p>
           </div>
         </article>
+      </div>
+    </section>
+    <section id="signup">
+      <div class="wrap">
+        <h2>Register for</h2>
+        <p>Your registration goes straight to Danny Hayes and Kevin Hinton, our sports ministry leaders, who will follow up with you.</p>
+        <form id="sports-form" class="sports-form">
+          <input type="hidden" name="_subject" value="Mid-Way Sports sign-up">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_cc" value="dannyhayes@mid-way.com,kevin.hinton@mid-way.com">
+          <p class="hp"><label>Don’t fill this out<input name="_honey" tabindex="-1" autocomplete="off"></label></p>
+          <fieldset>
+            <legend>Sport</legend>
+            <label><input type="checkbox" name="sport" value="Basketball" data-cost="95"> Basketball · $95 · ages 4–12 · games Jan 9–Feb 13</label>
+            <label><input type="checkbox" name="sport" value="Cheer" data-cost="125"> Cheer · $125 · ages 4–12 · games Jan 9–Feb 13</label>
+            <label><input type="checkbox" name="sport" value="Soccer" data-cost="95"> Soccer · $95 · ages 4–12 · fall season ended</label>
+            <label><input type="checkbox" name="sport" value="T-ball" data-cost="95"> T-ball · $95 · ages 3–6 · spring season ended</label>
+            <label><input type="checkbox" name="sport" value="Not sure / other" data-cost=""> Not sure / other · Cost: contact us</label>
+          </fieldset>
+          <p id="sports-total">Selected: none. Total: $0.</p>
+          <label>Parent name<input name="parent" required autocomplete="name"></label>
+          <label>Email<input name="email" type="email" required autocomplete="email"></label>
+          <label>Phone<input name="phone" type="tel" required autocomplete="tel"></label>
+          <label>Child’s name<input name="child" required></label>
+          <label>Age or grade<input name="age" required></label>
+          <label>Notes<textarea name="notes"></textarea></label>
+          <input type="hidden" name="selected_sports" id="selected-sports">
+          <input type="hidden" name="total" id="total-field">
+          <p class="form-error" hidden>Something went wrong. Call (919) 772-5864 or email kevin.hinton@mid-way.com.</p>
+          <button class="btn" type="submit">Send registration</button>
+        </form>
+        <p class="thanks" hidden>Thank you. Your registration goes straight to Danny Hayes and Kevin Hinton, our sports ministry leaders, who will follow up with you.</p>
+        <p>Questions? <a href="mailto:dannyhayes@mid-way.com,kevin.hinton@mid-way.com?subject=SOAR%20question">Email Danny Hayes and Kevin Hinton</a>.</p>
       </div>
     </section>
     <section>
@@ -98,6 +154,48 @@
   <script>
     var b = document.querySelector(".menu"), n = document.getElementById("nav");
     b.addEventListener("click", function () { var o = n.classList.toggle("open"); b.setAttribute("aria-expanded", o ? "true" : "false"); });
+    var form = document.getElementById("sports-form");
+    var total = document.getElementById("sports-total");
+    function refresh() {
+      var picked = [];
+      var sum = 0;
+      var contact = false;
+      form.querySelectorAll('input[name="sport"]:checked').forEach(function (box) {
+        picked.push(box.value);
+        if (box.getAttribute("data-cost")) sum += Number(box.getAttribute("data-cost"));
+        else contact = true;
+      });
+      document.getElementById("selected-sports").value = picked.join(", ");
+      document.getElementById("total-field").value = contact ? "$" + sum + " plus contact us" : "$" + sum;
+      total.textContent = picked.length ? "Selected: " + picked.join(", ") + ". Total: $" + sum + (contact ? " plus contact us." : ".") : "Selected: none. Total: $0.";
+      var subject = picked.length ? "Mid-Way Sports sign-up: " + picked.join(", ") : "Mid-Way Sports sign-up";
+      form.querySelector('[name="_subject"]').value = subject;
+    }
+    form.addEventListener("change", refresh);
+    form.addEventListener("submit", function (event) {
+      event.preventDefault();
+      refresh();
+      var honey = form.querySelector('[name="_honey"]');
+      if (honey && honey.value) return;
+      var button = form.querySelector("button");
+      button.disabled = true;
+      var params = new URLSearchParams();
+      new FormData(form).forEach(function (value, key) {
+        if (key !== "sport") params.append(key, String(value));
+      });
+      fetch("https://formsubmit.co/ajax/istaubs34@gmail.com", {
+        method: "POST",
+        headers: { "Content-Type": "application/x-www-form-urlencoded", Accept: "application/json" },
+        body: params
+      }).then(function (response) {
+        if (!response.ok) throw new Error("fail");
+        form.hidden = true;
+        document.querySelector(".thanks").hidden = false;
+      }).catch(function () {
+        form.querySelector(".form-error").hidden = false;
+        button.disabled = false;
+      });
+    });
   </script>
 </body>
 </html>

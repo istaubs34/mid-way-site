@@ -36,7 +36,13 @@ nav a { color: var(--blue); text-decoration: none; font-weight: 600; }
 .btn-line:hover { background: #fff; }
 .menu { display: none; border: 1px solid var(--line); background: #fff; border-radius: 999px; min-height: 44px; padding: 0 0.9rem; font: 600 0.9rem var(--sans); color: var(--blue); }
 .hero { margin: 0.8rem; border-radius: 28px; min-height: 78vh; position: relative; overflow: hidden; display: flex; align-items: flex-end; color: #fff; }
-.hero img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.hero img { position: absolute; inset: -6%; width: 112%; height: 112%; max-width: none; object-fit: cover; animation: ex-zoom 28s ease-in-out infinite alternate; }
+@keyframes ex-zoom { from { transform: scale(1); } to { transform: scale(1.06); } }
+@media (prefers-reduced-motion: reduce) { .hero img { animation: none; inset: 0; width: 100%; height: 100%; } }
+.times-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: .6rem; padding: 1rem 0 0; }
+.times-row p { margin: 0; }
+.times-row span { display: block; font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; color: var(--blue); font-weight: 700; }
+.times-row strong { display: block; font-size: 1.6rem; letter-spacing: -0.03em; }
 .hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(20,25,31,.05), rgba(20,25,31,.72)); }
 .hero-copy { position: relative; z-index: 1; padding: clamp(1.4rem, 4vw, 3rem); max-width: 760px; }
 .hero h1 { color: #fff; }
@@ -69,4 +75,5 @@ footer a { color: #f4efe8; }
   .photos { grid-template-columns: 1fr 1fr; }
   .photos img:first-child { grid-row: auto; min-height: 220px; height: 220px; }
   .hero { min-height: 70vh; margin: .4rem; }
+  .times-row { grid-template-columns: 1fr; }
 }
