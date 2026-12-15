@@ -57,26 +57,14 @@ nav a { color: var(--blue); text-decoration: none; font-weight: 600; }
 .btn-line { background: transparent; border-color: var(--ink); color: var(--ink); }
 .btn-line:hover { background: var(--ink); color: #fff; }
 .menu { display: none; border: 1px solid var(--line); background: #fff; border-radius: 999px; min-height: 44px; padding: 0 0.9rem; font: 600 0.9rem var(--sans); color: var(--blue); }
-.hero { padding: clamp(1.6rem, 4vw, 3.2rem) 0 0.4rem; }
-.hero-layout {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: clamp(1.4rem, 3vw, 2.6rem);
-  align-items: center;
-}
-.hero-copy { max-width: 38rem; }
+.hero { padding: 0 0 0.4rem; }
+.hero-photo { margin: 0 0 clamp(1.4rem, 3vw, 2.2rem); }
+.hero-photo img { width: 100%; height: auto; display: block; }
+.hero-copy { max-width: 40rem; padding-top: 0.2rem; }
 .hero h1 { color: var(--ink); font-size: clamp(2.8rem, 6vw, 4.6rem); margin: 0 0 0.7rem; }
 .hero .eyebrow { margin-bottom: 0.55rem; }
 .hero-lede { margin: 0 0 1.35rem; max-width: 36rem; color: var(--muted); font-size: 1.08rem; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 0.7rem; margin: 0; }
-.hero-photo { margin: 0; }
-.hero-photo img {
-  width: 100%;
-  height: min(68vh, 640px);
-  object-fit: cover;
-  object-position: center 42%;
-  border-radius: 28px;
-}
 .times-band {
   display: grid;
   grid-template-columns: 1fr;
@@ -107,9 +95,8 @@ nav a { color: var(--blue); text-decoration: none; font-weight: 600; }
 }
 .times-band .sub { color: var(--muted); font-size: 0.95rem; }
 section { padding: clamp(4rem, 8vw, 6.25rem) 0; }
+section.hero { padding: 0 0 0.5rem; }
 @media (min-width: 900px) {
-  .hero-layout { grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr); gap: 3rem; }
-  .hero-photo img { height: min(72vh, 560px); }
   .times-band { grid-template-columns: repeat(3, 1fr); }
   .times-band a { padding: 20px 18px 6px; }
   .times-band a + a { box-shadow: inset 1px 0 0 var(--line); }
@@ -140,5 +127,4 @@ footer a { color: #f4efe8; }
   .when, .split, .cards { grid-template-columns: 1fr; }
   .photos { grid-template-columns: 1fr 1fr; }
   .photos img:first-child { grid-row: auto; min-height: 220px; height: 220px; }
-  .hero-photo img { height: 240px; border-radius: 22px; }
 }
