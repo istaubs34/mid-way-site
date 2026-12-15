@@ -146,11 +146,12 @@ p { margin: 0 0 1rem; }
   display: none;
   align-items: center;
   justify-content: center;
+  align-self: center;
   box-sizing: border-box;
   height: 44px;
   min-height: 44px;
   margin: 0;
-  padding: 0 1.05rem;
+  padding: 0.5px 16px 0 16px;
   border: 1px solid var(--line);
   border-radius: 999px;
   background: white;
@@ -159,6 +160,7 @@ p { margin: 0 0 1rem; }
   font-size: 0.9rem;
   font-weight: 600;
   line-height: 1;
+  text-box: trim-both cap alphabetic;
   text-align: center;
   white-space: nowrap;
   cursor: pointer;

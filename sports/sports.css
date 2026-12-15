@@ -22,7 +22,28 @@ header a { color: #f4efe8; text-decoration: none; font-weight: 650; }
 .bar { width: min(1100px, calc(100% - 1.4rem)); margin: 0 auto; min-height: 68px; display: flex; align-items: center; gap: .8rem; }
 .logo { font-family: var(--serif); font-size: 1.4rem; letter-spacing: -0.03em; }
 nav { margin-left: auto; display: flex; gap: .85rem; }
-.menu { display: none; background: transparent; color: #fff; border: 1px solid #fff; border-radius: 999px; min-height: 42px; padding: 0 .8rem; }
+.menu {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  align-self: center;
+  box-sizing: border-box;
+  height: 44px;
+  margin: 0;
+  padding: 0.5px 16px 0 16px;
+  border: 1px solid #fff;
+  border-radius: 999px;
+  background: transparent;
+  color: #fff;
+  font-family: var(--sans);
+  font-size: 0.9rem;
+  font-weight: 600;
+  line-height: 1;
+  text-box: trim-both cap alphabetic;
+  text-align: center;
+  white-space: nowrap;
+  appearance: none;
+}
 .hero { display: grid; grid-template-columns: 1.1fr .9fr; gap: 1rem; align-items: end; padding: 1.5rem 0 2rem; }
 .hero img { width: 100%; height: 420px; object-fit: cover; border-radius: 8px 48px 8px 48px; }
 .kicker { letter-spacing: .16em; text-transform: uppercase; font-size: .75rem; font-weight: 700; color: var(--gold); }

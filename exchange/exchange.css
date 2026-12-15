@@ -56,7 +56,30 @@ nav a { color: var(--blue); text-decoration: none; font-weight: 600; }
 .btn-blue:hover, .btn-accent:hover { background: #0f4a68; border-color: #0f4a68; color: #fff; }
 .btn-line { background: transparent; border-color: var(--ink); color: var(--ink); }
 .btn-line:hover { background: var(--ink); color: #fff; }
-.menu { display: none; border: 1px solid var(--line); background: #fff; border-radius: 999px; min-height: 44px; padding: 0 0.9rem; font: 600 0.9rem var(--sans); color: var(--blue); }
+.menu {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  align-self: center;
+  box-sizing: border-box;
+  height: 44px;
+  min-height: 44px;
+  margin: 0;
+  padding: 0.5px 16px 0 16px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--blue);
+  font-family: var(--sans);
+  font-size: 0.9rem;
+  font-weight: 600;
+  line-height: 1;
+  text-box: trim-both cap alphabetic;
+  text-align: center;
+  white-space: nowrap;
+  cursor: pointer;
+  appearance: none;
+}
 .hero { padding: 0 0 0.4rem; }
 .hero-photo { margin: 0 0 clamp(1.4rem, 3vw, 2.2rem); }
 .hero-photo img { width: 100%; height: auto; display: block; }
