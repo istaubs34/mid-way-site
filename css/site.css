@@ -137,13 +137,25 @@ p { margin: 0 0 1rem; }
 
 .nav-toggle {
   display: none;
-  border: 1px solid var(--line);
-  background: white;
-  border-radius: 999px;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  height: 44px;
   min-height: 44px;
-  padding: 0 1rem;
-  font: 600 0.9rem var(--sans);
+  margin: 0;
+  padding: 0 1.05rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: white;
   color: var(--blue);
+  font-family: var(--sans);
+  font-size: 0.9rem;
+  font-weight: 600;
+  line-height: 1;
+  text-align: center;
+  white-space: nowrap;
+  cursor: pointer;
+  appearance: none;
 }
 
 .site-nav {
@@ -583,6 +595,70 @@ a.card:hover { border-color: var(--gold); }
 }
 .sermon-speaker { display: block; font-weight: 650; font-size: 0.88rem; }
 .sermon-date { display: block; font-size: 0.75rem; color: rgba(255, 255, 255, 0.88); }
+
+.sermon-grid .sermon {
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+  aspect-ratio: auto;
+  align-items: stretch;
+  background: #12161a;
+}
+.sermon-grid .sermon-copy {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 0.4rem;
+  padding: 0.9rem 0.95rem;
+  min-width: 0;
+}
+.sermon-grid .sermon-series,
+.sermon-grid .sermon-scripture,
+.sermon-grid .sermon-title,
+.sermon-grid .sermon-meta,
+.sermon-grid .sermon-play {
+  position: static;
+  text-shadow: none;
+}
+.sermon-grid .sermon-series {
+  display: block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: #f3e2c4;
+}
+.sermon-grid .sermon-title {
+  font-size: clamp(1.15rem, 1.7vw, 1.85rem);
+  line-height: 0.92;
+}
+.sermon-grid .sermon-play {
+  position: relative;
+  width: 2.4rem;
+  height: 2.4rem;
+  margin-top: auto;
+}
+.sermon-grid .sermon-play::before { left: 0.92rem; top: 0.62rem; }
+.sermon-grid .sermon-photo {
+  position: relative;
+  background: #0e1626;
+  min-height: 100%;
+}
+.sermon-grid .sermon-photo img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: contain;
+  object-position: center center;
+}
+@media (max-width: 640px) {
+  .sermon-grid .sermon { grid-template-columns: 1fr; }
+  .sermon-grid .sermon-photo {
+    order: -1;
+    aspect-ratio: 16 / 9;
+    min-height: 0;
+  }
+}
 
 .upcoming { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.8rem; }
 .upcoming article {
