@@ -614,8 +614,7 @@ a.card:hover { border-color: var(--gold); }
 .sermon-grid .sermon-series,
 .sermon-grid .sermon-scripture,
 .sermon-grid .sermon-title,
-.sermon-grid .sermon-meta,
-.sermon-grid .sermon-play {
+.sermon-grid .sermon-meta {
   position: static;
   text-shadow: none;
 }
@@ -631,16 +630,20 @@ a.card:hover { border-color: var(--gold); }
   line-height: 0.92;
 }
 .sermon-grid .sermon-play {
-  position: relative;
-  width: 2.4rem;
-  height: 2.4rem;
-  margin-top: auto;
+  position: absolute;
+  right: 0.65rem;
+  bottom: 0.65rem;
+  z-index: 1;
+  width: 2.5rem;
+  height: 2.5rem;
+  margin: 0;
 }
-.sermon-grid .sermon-play::before { left: 0.92rem; top: 0.62rem; }
+.sermon-grid .sermon-play::before { left: 0.96rem; top: 0.68rem; }
 .sermon-grid .sermon-photo {
   position: relative;
-  background: #0e1626;
   min-height: 100%;
+  overflow: hidden;
+  background: #0e1626;
 }
 .sermon-grid .sermon-photo img {
   position: absolute;
@@ -648,8 +651,8 @@ a.card:hover { border-color: var(--gold); }
   width: 100%;
   height: 100%;
   max-width: none;
-  object-fit: contain;
-  object-position: center center;
+  object-fit: cover;
+  object-position: center 22%;
 }
 @media (max-width: 640px) {
   .sermon-grid .sermon { grid-template-columns: 1fr; }
