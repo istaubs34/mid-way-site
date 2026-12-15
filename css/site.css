@@ -604,70 +604,103 @@ a.card:hover { border-color: var(--gold); }
 .sermon-date { display: block; font-size: 0.75rem; color: rgba(255, 255, 255, 0.88); }
 
 .sermon-grid .sermon {
-  display: grid;
-  grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
-  aspect-ratio: auto;
-  align-items: stretch;
-  background: #12161a;
+  display: block;
+  aspect-ratio: 16 / 11;
+  min-height: 250px;
+  background: transparent;
+}
+.sermon-grid .sermon-photo,
+.sermon-grid .sermon-copy {
+  position: absolute;
+  inset: 0;
+}
+.sermon-grid .sermon-photo { z-index: 0; overflow: hidden; background: transparent; }
+.sermon-grid .sermon-photo img {
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  object-position: 18% 32%;
+  transform: scale(1.62);
+  transform-origin: 18% 34%;
+}
+.sermon-grid .sermon:nth-child(1) .sermon-photo img {
+  object-position: 12% 30%;
+  transform: scale(1.72);
+  transform-origin: 12% 32%;
+}
+.sermon-grid .sermon:nth-child(3) .sermon-photo img {
+  object-position: 8% 28%;
+  transform: scale(1.7);
+  transform-origin: 8% 30%;
 }
 .sermon-grid .sermon-copy {
+  z-index: 1;
+  right: auto;
+  width: min(44%, 11.2rem);
   display: flex;
   flex-direction: column;
-  justify-content: flex-start;
-  gap: 0.4rem;
-  padding: 0.9rem 0.95rem;
-  min-width: 0;
+  justify-content: space-between;
+  gap: 0.35rem;
+  padding: 0.85rem 0.75rem 0.8rem 0.9rem;
+  background: linear-gradient(90deg, rgba(8, 10, 14, 0.45) 0%, rgba(8, 10, 14, 0.2) 58%, rgba(8, 10, 14, 0) 100%);
 }
 .sermon-grid .sermon-series,
 .sermon-grid .sermon-scripture,
 .sermon-grid .sermon-title,
 .sermon-grid .sermon-meta {
   position: static;
-  text-shadow: none;
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.35);
 }
 .sermon-grid .sermon-series {
   display: block;
-  font-size: 0.78rem;
+  font-size: 0.72rem;
   font-weight: 700;
   letter-spacing: 0.04em;
   color: #f3e2c4;
 }
+.sermon-grid .sermon-scripture { font-size: 0.68rem; }
 .sermon-grid .sermon-title {
-  font-size: clamp(1.15rem, 1.7vw, 1.85rem);
-  line-height: 0.92;
+  font-size: clamp(1.05rem, 1.35vw, 1.7rem);
+  line-height: 0.9;
+  margin: auto 0;
 }
 .sermon-grid .sermon-play {
   position: absolute;
-  right: 0.65rem;
-  bottom: 0.65rem;
-  z-index: 1;
-  width: 2.5rem;
-  height: 2.5rem;
+  top: auto;
+  right: 0.55rem;
+  bottom: 0.55rem;
+  z-index: 2;
+  width: 2rem;
+  height: 2rem;
   margin: 0;
 }
-.sermon-grid .sermon-play::before { left: 0.96rem; top: 0.68rem; }
-.sermon-grid .sermon-photo {
-  position: relative;
-  min-height: 100%;
-  overflow: hidden;
-  background: #0e1626;
+.sermon-grid .sermon-play::before {
+  left: 0.74rem;
+  top: 0.5rem;
+  border-width: 0.42rem 0 0.42rem 0.68rem;
 }
-.sermon-grid .sermon-photo img {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  max-width: none;
-  object-fit: cover;
-  object-position: center 22%;
-}
-@media (max-width: 640px) {
-  .sermon-grid .sermon { grid-template-columns: 1fr; }
-  .sermon-grid .sermon-photo {
-    order: -1;
-    aspect-ratio: 16 / 9;
-    min-height: 0;
+@media (max-width: 700px) {
+  .sermon-grid .sermon { aspect-ratio: 3 / 4; min-height: 460px; }
+  .sermon-grid .sermon-photo img,
+  .sermon-grid .sermon:nth-child(1) .sermon-photo img,
+  .sermon-grid .sermon:nth-child(3) .sermon-photo img {
+    object-position: 40% 40%;
+    transform: scale(1.16);
+    transform-origin: 42% 42%;
   }
+  .sermon-grid .sermon:nth-child(1) .sermon-photo img {
+    object-position: 34% 38%;
+    transform: scale(1.22);
+    transform-origin: 36% 40%;
+  }
+  .sermon-grid .sermon:nth-child(3) .sermon-photo img {
+    object-position: 24% 36%;
+    transform: scale(1.28);
+    transform-origin: 24% 38%;
+  }
+  .sermon-grid .sermon-copy { width: min(38%, 8.6rem); padding: 0.7rem 0.4rem 0.65rem 0.7rem; }
+  .sermon-grid .sermon-title { font-size: 1.12rem; }
 }
 
 .upcoming { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.8rem; }
