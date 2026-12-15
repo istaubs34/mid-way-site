@@ -35,7 +35,7 @@ nav a { color: var(--blue); font-weight: 650; text-decoration: none; }
 .age .pad { padding: 1rem 1.05rem 1.15rem; }
 .when { color: var(--blue); font-weight: 700; font-size: .92rem; }
 .family-plan { background: #fff; border: 1px solid var(--line); border-radius: 20px; padding: 1rem; margin: 0 0 1rem; }
-.family-plan-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .6rem; }
+.family-plan-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .6rem; }
 .family-plan-grid div { background: var(--sand); border-radius: 14px; padding: .7rem .75rem; }
 .family-when { margin: 0 0 .2rem; font-weight: 700; color: var(--blue); }
 .family-plan-grid p { margin: 0 0 .3rem; }
