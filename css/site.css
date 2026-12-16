@@ -281,17 +281,19 @@ p { margin: 0 0 1rem; }
   height: 100%;
   object-fit: cover;
   opacity: 0;
-  animation: hero-fade 32s infinite;
+  animation: hero-fade 40s infinite;
 }
 .hero-loop img:nth-child(1) { animation-delay: 0s; }
-.hero-loop img:nth-child(2) { animation-delay: 8s; }
-.hero-loop img:nth-child(3) { animation-delay: 16s; }
-.hero-loop img:nth-child(4) { animation-delay: 24s; }
+.hero-loop img:nth-child(2) { animation-delay: 6.667s; }
+.hero-loop img:nth-child(3) { animation-delay: 13.333s; }
+.hero-loop img:nth-child(4) { animation-delay: 20s; }
+.hero-loop img:nth-child(5) { animation-delay: 26.667s; }
+.hero-loop img:nth-child(6) { animation-delay: 33.333s; }
 @keyframes hero-fade {
   0% { opacity: 0; transform: scale(1); }
-  6% { opacity: 1; }
-  22% { opacity: 1; }
-  28% { opacity: 0; transform: scale(1.06); }
+  4% { opacity: 1; }
+  14.7% { opacity: 1; }
+  18.7% { opacity: 0; transform: scale(1.06); }
   100% { opacity: 0; transform: scale(1.06); }
 }
 @media (prefers-reduced-motion: reduce) {
@@ -655,8 +657,10 @@ a.card:hover { border-color: var(--gold); }
 }
 .sermon-grid .sermon-scripture { font-size: 0.68rem; }
 .sermon-grid .sermon-title {
-  font-size: clamp(1.05rem, 1.35vw, 1.7rem);
-  line-height: 0.9;
+  font-weight: 800;
+  font-size: clamp(1.58rem, 2.03vw, 2.55rem);
+  line-height: 0.88;
+  letter-spacing: -0.01em;
   margin: auto 0;
 }
 .sermon-grid .sermon-play {
@@ -693,7 +697,7 @@ a.card:hover { border-color: var(--gold); }
     transform-origin: 24% 38%;
   }
   .sermon-grid .sermon-copy { width: min(52%, 12.5rem); padding: 0.7rem 0.55rem 0.65rem 0.75rem; }
-  .sermon-grid .sermon-title { font-size: 1.12rem; }
+  .sermon-grid .sermon-title { font-size: 1.68rem; }
   .sermon-grid .sermon-speaker { white-space: nowrap; }
 }
 
@@ -1002,6 +1006,10 @@ textarea { min-height: 140px; resize: vertical; }
 table { width: 100%; border-collapse: collapse; background: white; border-radius: 16px; overflow: hidden; }
 th, td { text-align: left; padding: 0.7rem 0.8rem; border-bottom: 1px solid var(--line); vertical-align: top; }
 th { font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+
+@media (max-width: 768px) {
+  .adults-intro .photo-frame { display: none; }
+}
 
 @media (max-width: 980px) {
   .times, .split, .week, .page-hero.with-photo, .cards-4, .sermon-grid, .footer-grid, .staff-grid {

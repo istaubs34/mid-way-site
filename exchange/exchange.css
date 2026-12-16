@@ -51,6 +51,15 @@ header.is-stuck { border-bottom-color: var(--line); }
 .word:hover .word-mark { color: var(--blue); }
 nav { margin-left: auto; display: flex; align-items: center; gap: 0.85rem; }
 nav a { color: var(--blue); text-decoration: none; font-weight: 600; }
+nav a.nav-church {
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 560;
+  font-size: 1.05rem;
+  letter-spacing: 0.01em;
+  color: var(--muted);
+}
+nav a.nav-church:hover { color: var(--blue); }
 .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 1.25rem; border-radius: 999px; text-decoration: none; font-weight: 600; letter-spacing: 0.01em; border: 1.5px solid transparent; }
 .btn-blue, .btn-accent { background: var(--blue); border-color: var(--blue); color: #fff; }
 .btn-blue:hover, .btn-accent:hover { background: #0f4a68; border-color: #0f4a68; color: #fff; }
@@ -129,6 +138,7 @@ section.hero { padding: 0 0 0.5rem; }
 .split, .when { display: grid; grid-template-columns: 1.1fr .9fr; gap: 1.2rem; align-items: center; }
 .when { align-items: end; }
 .clock { font-family: var(--display); font-weight: 600; font-size: clamp(3.2rem, 8vw, 6.2rem); line-height: .92; letter-spacing: -0.045em; margin: 0; }
+.when-line { font-family: var(--display); font-weight: 600; font-size: clamp(1.45rem, 3vw, 2.15rem); letter-spacing: -0.03em; margin: 0.2rem 0 0.35rem; }
 .subtime { color: var(--muted); font-size: 1.15rem; margin-top: .4rem; }
 .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
 .card { background: #fff; border: 1px solid var(--line); border-radius: 22px; overflow: hidden; }
